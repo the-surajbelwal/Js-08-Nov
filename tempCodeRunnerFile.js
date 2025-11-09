@@ -1,0 +1,1 @@
+console.log(`My name is ${myName} and my age is ${myAge}.`);
